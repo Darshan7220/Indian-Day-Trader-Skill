@@ -7,6 +7,77 @@ INR, enforce risk limits, and prepare paper or Angel One SmartAPI orders.
 
 Free, MIT, standard-library Python 3.8+ (nothing to `pip install`).
 
+## Install
+
+### Claude & Claude Code
+
+Paste this into Claude:
+
+```text
+https://github.com/Darshan7220/Indian-Day-Trader-Skill
+
+install skill
+```
+
+Or install as a plugin in Claude Code:
+
+```text
+/plugin marketplace add Darshan7220/Indian-Day-Trader-Skill
+/plugin install indian-day-trader-skill@indian-day-trader-skill
+```
+
+Claude Code namespaces plugin skills, so installed as a plugin they show up as
+`/indian-day-trader-skill:in-trader-scanner` and so on. Copy the folders instead
+if you want plain `/in-trader-scanner`:
+
+```bash
+git clone https://github.com/Darshan7220/Indian-Day-Trader-Skill.git
+cp -r Indian-Day-Trader-Skill/in-trader-* ~/.claude/skills/
+```
+
+Project-local instead of global: copy the same folders into your repo's
+`.claude/skills/`. No Claude Code at all? Paste any single `SKILL.md` at the
+top of a chat and it runs as a mode (you lose the Python tools, but the method works).
+
+### Google Antigravity
+
+Clone the repository and copy the `in-trader-*` skill folders into your Antigravity skills directory:
+
+- **Global (all projects):** `~/.agents/skills/` (or `~/.gemini/config/skills/`)
+- **Project-local (single workspace):** `.agents/skills/` in your project root
+
+**macOS / Linux:**
+
+```bash
+git clone https://github.com/Darshan7220/Indian-Day-Trader-Skill.git
+mkdir -p ~/.agents/skills
+cp -r Indian-Day-Trader-Skill/in-trader-* ~/.agents/skills/
+```
+
+**Windows (PowerShell):**
+
+```powershell
+git clone https://github.com/Darshan7220/Indian-Day-Trader-Skill.git
+New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.agents\skills" | Out-Null
+Copy-Item -Recurse -Force "Indian-Day-Trader-Skill\in-trader-*" "$env:USERPROFILE\.agents\skills\"
+```
+
+Open a new conversation in Antigravity and the 11 `in-trader-*` skills will be discovered automatically.
+
+> **Requirements:** Python 3.8 or newer (`python --version`). Nothing to `pip install`.
+
+## Quick Start
+
+Once installed, trigger any skill by slash command or natural language in Claude Code or Antigravity:
+
+- **Scan the market:** `/in-trader-scanner` or *"Scan NSE for opening range breakouts"*
+- **Check news & filings:** `/in-trader-news` or *"Check news and corporate announcements on RELIANCE"*
+- **Research fundamentals:** `/in-trader-analyst` or *"Check quarterly results for TCS"*
+- **Track insider & bulk deals:** `/in-trader-insider` or *"Show today's SEBI PIT insider trades and NSE bulk deals"*
+- **Full trade workflow:** `scanner -> news -> entry -> exit -> timemachine -> budget -> risk -> broker`
+
+> **Tip:** Paper trading (`"paper": true`) is enabled by default in `in-trader-budget/config.example.json`. Copy/customize your budget & risk settings inside your working `trader/` folder as prompted by `/in-trader-budget` and `/in-trader-risk`.
+
 ## The Eleven Skills
 
 | command | job | what it does |
