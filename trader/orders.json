@@ -1,0 +1,23 @@
+{
+  "currency": "INR",
+  "orders": [
+    {
+      "index": 1,
+      "symbol": "COALINDIA.NS",
+      "exchange": "NSE",
+      "side": "BUY",
+      "order_type": "LIMIT",
+      "product_type": "INTRADAY",
+      "qty": 19,
+      "entry": 388.6,
+      "stop": 387.42,
+      "target": 390.96,
+      "notional_inr": 7383.4,
+      "max_loss_inr": 22.42,
+      "max_profit_inr": 44.84,
+      "est_charges_inr": 7.9,
+      "flat_by": "15:15",
+      "fingerprint": "def84df86f495787"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+﻿{
+  "symbol": "SBILIFE.NS",
+  "side": "buy",
+  "currency": "INR",
+  "setup": "orb",
+  "entry": 1806.6,
+  "entry_time": "10:40",
+  "entry_date": "2026-12-17",
+  "stop": 1797.95,
+  "stop_rule": "or-mid",
+  "target": 1823.9,
+  "target_rule": "2R",
+  "risk_per_share": 8.65,
+  "reward_per_share": 17.3,
+  "reward_risk": 2.0,
+  "flat_by": "15:15",
+  "or_high": 1804.5,
+  "or_low": 1791.4,
+  "warnings": [],
+  "note": "A stop is a plan, not a guarantee: a gap or circuit limit can fill past it."
+}

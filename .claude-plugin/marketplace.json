@@ -1,0 +1,10 @@
+{
+  "name": "indian-day-trader-skill",
+  "plugins": [
+    {
+      "name": "indian-day-trader-skill",
+      "source": "./",
+      "description": "11 AI agent skills for Indian stock market (NSE/BSE) day trading with Paper Trading default and Angel One SmartAPI support."
+    }
+  ]
+}

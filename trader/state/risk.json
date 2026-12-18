@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-18",
+  "checked_at": "2026-12-18 11:21 IST",
+  "results": [
+    {
+      "index": 1,
+      "symbol": "COALINDIA.NS",
+      "fingerprint": "def84df86f495787",
+      "verdict": "PASS",
+      "reasons": [],
+      "date": "2026-12-18",
+      "checked_at": "2026-12-18 11:21 IST"
+    }
+  ]
+}

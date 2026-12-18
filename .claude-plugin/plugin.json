@@ -1,0 +1,6 @@
+{
+  "name": "indian-day-trader-skill",
+  "version": "1.0.0",
+  "description": "11 AI agent skills for Indian stock market (NSE/BSE) day trading: scan charts, track corporate announcements & insider deals, time entries and exits, replay 10,000 sessions, size positions in INR, enforce risk limits, and prepare paper or Angel One SmartAPI orders.",
+  "skills": "./"
+}

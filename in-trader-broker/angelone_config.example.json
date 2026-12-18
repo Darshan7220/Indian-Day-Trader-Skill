@@ -1,0 +1,12 @@
+{
+  "broker": "angelone",
+  "paper": true,
+  "exchange": "NSE",
+  "product_type": "INTRADAY",
+  "env": {
+    "ANGEL_API_KEY": "paste your SmartAPI key in environment variables or local config, never in chat",
+    "ANGEL_CLIENT_ID": "your Angel One client code",
+    "ANGEL_PIN": "your 4-digit MPIN",
+    "ANGEL_TOTP_SECRET": "your TOTP base32 secret"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "mode": "orb",
+  "exchange": "NSE",
+  "currency": "INR",
+  "as_of": "2026-12-18 11:18 IST",
+  "universe": 50,
+  "scanned": 49,
+  "failed": 1,
+  "hits": [
+    {
+      "symbol": "APOLLOHOSP.NS",
+      "setup": "orb_breakout",
+      "close": 9630.0,
+      "or_high": 9616.5,
+      "or_low": 9527.0,
+      "pct_over_or": 0.14,
+      "volume": 66977,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "ASIANPAINT.NS",
+      "setup": "orb_breakout",
+      "close": 2558.0,
+      "or_high": 2548.6,
+      "or_low": 2513.0,
+      "pct_over_or": 0.37,
+      "volume": 272113,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "BAJAJFINSV.NS",
+      "setup": "orb_breakout",
+      "close": 1861.3,
+      "or_high": 1860.3,
+      "or_low": 1846.5,
+      "pct_over_or": 0.05,
+      "volume": 120054,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "CIPLA.NS",
+      "setup": "orb_breakout",
+      "close": 1541.0,
+      "or_high": 1523.2,
+      "or_low": 1517.4,
+      "pct_over_or": 1.17,
+      "volume": 523357,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "COALINDIA.NS",
+      "setup": "orb_breakout",
+      "close": 389.2,
+      "or_high": 388.45,
+      "or_low": 386.4,
+      "pct_over_or": 0.19,
+      "volume": 1747720,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "EICHERMOT.NS",
+      "setup": "orb_breakout",
+      "close": 8438.0,
+      "or_high": 8415.0,
+      "or_low": 8357.0,
+      "pct_over_or": 0.27,
+      "volume": 63994,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "GRASIM.NS",
+      "setup": "orb_breakout",
+      "close": 3146.1,
+      "or_high": 3115.0,
+      "or_low": 3091.4,
+      "pct_over_or": 1.0,
+      "volume": 86595,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "HEROMOTOCO.NS",
+      "setup": "orb_breakout",
+      "close": 5298.0,
+      "or_high": 5282.5,
+      "or_low": 5230.5,
+      "pct_over_or": 0.29,
+      "volume": 98690,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "HINDALCO.NS",
+      "setup": "orb_breakout",
+      "close": 933.15,
+      "or_high": 928.0,
+      "or_low": 920.1,
+      "pct_over_or": 0.55,
+      "volume": 1779987,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "INFY.NS",
+      "setup": "orb_breakout",
+      "close": 1106.5,
+      "or_high": 1103.5,
+      "or_low": 1088.2,
+      "pct_over_or": 0.27,
+      "volume": 3477684,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "KOTAKBANK.NS",
+      "setup": "orb_breakout",
+      "close": 522.85,
+      "or_high": 520.0,
+      "or_low": 517.45,
+      "pct_over_or": 0.55,
+      "volume": 2638669,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "LT.NS",
+      "setup": "orb_breakout",
+      "close": 4349.0,
+      "or_high": 4325.0,
+      "or_low": 4285.5,
+      "pct_over_or": 0.55,
+      "volume": 700231,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "MARUTI.NS",
+      "setup": "orb_breakout",
+      "close": 13532.0,
+      "or_high": 13531.0,
+      "or_low": 13416.0,
+      "pct_over_or": 0.01,
+      "volume": 61844,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "NTPC.NS",
+      "setup": "orb_breakout",
+      "close": 320.25,
+      "or_high": 319.45,
+      "or_low": 318.15,
+      "pct_over_or": 0.25,
+      "volume": 1218172,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "NESTLEIND.NS",
+      "setup": "orb_breakout",
+      "close": 1316.5,
+      "or_high": 1305.0,
+      "or_low": 1293.3,
+      "pct_over_or": 0.88,
+      "volume": 327113,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "ONGC.NS",
+      "setup": "orb_breakout",
+      "close": 217.39,
+      "or_high": 216.06,
+      "or_low": 215.38,
+      "pct_over_or": 0.62,
+      "volume": 1905664,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "POWERGRID.NS",
+      "setup": "orb_breakout",
+      "close": 268.5,
+      "or_high": 267.05,
+      "or_low": 265.85,
+      "pct_over_or": 0.54,
+      "volume": 2107443,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "RELIANCE.NS",
+      "setup": "orb_breakout",
+      "close": 1256.4,
+      "or_high": 1247.9,
+      "or_low": 1240.5,
+      "pct_over_or": 0.68,
+      "volume": 4432113,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "SBIN.NS",
+      "setup": "orb_breakout",
+      "close": 1096.9,
+      "or_high": 1088.4,
+      "or_low": 1076.4,
+      "pct_over_or": 0.78,
+      "volume": 3718301,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "SUNPHARMA.NS",
+      "setup": "orb_breakout",
+      "close": 2142.0,
+      "or_high": 2086.2,
+      "or_low": 2070.2,
+      "pct_over_or": 2.67,
+      "volume": 2579783,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "TCS.NS",
+      "setup": "orb_breakout",
+      "close": 2506.2,
+      "or_high": 2503.0,
+      "or_low": 2469.8,
+      "pct_over_or": 0.13,
+      "volume": 1222438,
+      "bar_time": "11:15"
+    },
+    {
+      "symbol": "TATACONSUM.NS",
+      "setup": "orb_breakout",
+      "close": 1154.6,
+      "or_high": 1150.7,
+      "or_low": 1141.7,
+      "pct_over_or": 0.34,
+      "volume": 96883,
+      "bar_time": "11:15"
+    }
+  ]
+}

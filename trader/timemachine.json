@@ -1,0 +1,20 @@
+{
+  "symbol": "COALINDIA.NS",
+  "sessions_in_pool": 59,
+  "monte_carlo": {
+    "trials": 10000,
+    "seed": 19,
+    "target_first_pct": 33.5,
+    "stop_first_pct": 62.8,
+    "open_at_flat_by_pct": 3.7,
+    "expected_r": 0.062
+  },
+  "historical_orb": {
+    "fired": 30,
+    "wins": 3,
+    "losses": 16,
+    "flat_exits": 11
+  },
+  "verdict": "slight lean",
+  "note": "Simulation from past 5-min bars, not a prediction."
+}

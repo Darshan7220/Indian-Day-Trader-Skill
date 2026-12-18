@@ -1,0 +1,21 @@
+{
+  "symbol": "COALINDIA.NS",
+  "side": "buy",
+  "currency": "INR",
+  "setup": "orb",
+  "entry": 388.6,
+  "entry_time": "10:35",
+  "entry_date": "2026-12-18",
+  "stop": 387.42,
+  "stop_rule": "or-mid",
+  "target": 390.96,
+  "target_rule": "2R",
+  "risk_per_share": 1.18,
+  "reward_per_share": 2.36,
+  "reward_risk": 2.0,
+  "flat_by": "15:15",
+  "or_high": 388.45,
+  "or_low": 386.4,
+  "warnings": [],
+  "note": "A stop is a plan, not a guarantee: a gap or circuit limit can fill past it."
+}

@@ -1,0 +1,18 @@
+{
+  "rules": [
+    {
+      "id": "nse-open",
+      "type": "time",
+      "time": "09:15",
+      "label": "NSE/BSE Opening Bell",
+      "fired_date": ""
+    },
+    {
+      "id": "nse-mis-warning",
+      "type": "time",
+      "time": "15:15",
+      "label": "Flatten MIS positions before broker auto-square-off",
+      "fired_date": ""
+    }
+  ]
+}
